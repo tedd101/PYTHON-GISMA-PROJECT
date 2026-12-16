@@ -1,0 +1,7 @@
+car_id,make,model,year,daily_rate,available
+kdy123d,Toyota,Corolla,2022,4500.00,True
+kay345f,Honda,Civic,2021,4250.00,True
+kdd543d,Ford,Escape,2023,6500.00,True
+kyt565t,Nissan,Note,2020,3500.00,False
+kay463p,Benz,amg,2022,7500.00,True
+kax536t,marc-x,turbo,2021,7000.00,True

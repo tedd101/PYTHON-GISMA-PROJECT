@@ -1,0 +1,2 @@
+rental_id,car_id,customer_id,start_date,days,total_cost,status
+R001,kyt565t,C002,2026-11-22,3,10500.00,Active
